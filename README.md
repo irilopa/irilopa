@@ -1,80 +1,35 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/irilopa/irilopa/main/assets/profile-banner.svg" alt="Iván López Rilopa · Backend y Android · Desarrollo junior" width="100%">
-</p>
-
 # Iván López Rilopa
 
-**Desarrollador junior · Java/Spring Boot y Android/Kotlin**  
-Madrid · Aplicaciones Android, APIs REST y bases de datos
+![Desarrollo backend y Android con Java, Spring Boot, Kotlin y Jetpack Compose](assets/profile-banner.svg)
+
+**Desarrollador junior de backend y Android · Madrid**
+
+Desarrollo APIs REST con **Java, Spring Boot y PostgreSQL** y aplicaciones Android con **Kotlin y Jetpack Compose**. Tengo formación en Desarrollo de Aplicaciones Multiplataforma y en Sistemas Microinformáticos y Redes. Busco mi primer puesto junior en backend Java o Android en Madrid, con opciones presenciales, híbridas o remotas.
 
 [Portfolio](https://ivanrilopa.com) · [LinkedIn](https://www.linkedin.com/in/ivan-lopez-rilopa) · [Correo](mailto:ivanrilopa22@gmail.com)
 
----
+## Proyectos destacados
 
-## Sobre mí
+### Amani · Plataforma para consultas psicológicas
 
-Desarrollo aplicaciones Android con **Kotlin y Jetpack Compose** y servicios backend con **Java, Spring Boot y PostgreSQL**. Mi formación en Desarrollo de Aplicaciones Multiplataforma y en Sistemas Microinformáticos y Redes me ayuda a conectar el desarrollo con sus entornos.
+Proyecto de equipo de mis prácticas curriculares. Amani conecta a pacientes y psicólogos y reúne la gestión de citas, el historial clínico y la mensajería en una misma plataforma.
 
-Durante mis prácticas curriculares participé en **Amani**, un proyecto de equipo para conectar pacientes y psicólogos, trabajando en su backend y su aplicación Android.
+- **Backend.** Configuré con el equipo la integración con Firebase Admin, el entorno en Google Cloud y la ejecución del servicio con Docker. [API REST en Java y Spring Boot](https://github.com/AmaniGrupo1/amani-apirest#readme)
+- **Android.** Desarrollé el chat entre pacientes y psicólogos con apoyo del equipo y contribuí a la agenda de ambos perfiles. [App en Kotlin y Jetpack Compose](https://github.com/AmaniGrupo1/AmaniAndroid#readme)
 
-Busco mi **primer puesto junior en backend Java o desarrollo Android** en Madrid, donde seguir aprendiendo sobre arquitectura, pruebas y desarrollo de producto.  
-**Disponibilidad:** presencial, semipresencial o remoto; incorporación desde [COMPLETAR].
+### PokéManager · Colección Pokémon para Android
 
-## Proyectos seleccionados
+Proyecto personal. La app permite guardar una colección por usuario, buscar y filtrar por tipo y consultar las debilidades de cada Pokémon. Usa Firebase Authentication y Cloud Firestore, y consulta PokéAPI con Retrofit para rellenar las fichas.
 
-### 01 · Amani — Backend
+[Ver código y configuración](https://github.com/irilopa/PokeManager#readme) · [Ver todas las capturas](https://github.com/irilopa/PokeManager#capturas)
 
-**Proyecto de equipo · Java / Spring Boot / PostgreSQL**
+<p>
+  <img src="https://raw.githubusercontent.com/irilopa/PokeManager/main/docs/screenshots/coleccion.png" alt="Colección de Pokémon con buscador y filtros por tipo" width="160">
+  <img src="https://raw.githubusercontent.com/irilopa/PokeManager/main/docs/screenshots/detalle.png" alt="Ficha de Charizard con tipos y estadísticas" width="160">
+</p>
 
-API REST para la gestión de consultas psicológicas, con usuarios, citas e historial clínico.  
-**Mi aportación:** configuré la conexión con Firebase Admin, GCP y la dockerización del servicio, en colaboración con mis compañeros.
+## Tecnologías
 
-[Explorar backend](https://github.com/AmaniGrupo1/amani-apirest) · [Documentación](https://github.com/AmaniGrupo1/amani-apirest/blob/main/README.md)
-
-<!-- Captura o GIF: ![Captura del backend de Amani]([COMPLETAR]) -->
-
-### 02 · Amani — Android
-
-**Proyecto de equipo · Kotlin / Jetpack Compose / Koin**
-
-Aplicación Android de la misma plataforma, con interfaces para pacientes, psicólogos y administración. Utiliza Retrofit para comunicarse con el backend.  
-**Mi aportación:** participé en parte de la agenda de pacientes y psicólogos y desarrollé el chat entre ambos, con ayuda de mis compañeros.
-
-[Explorar aplicación](https://github.com/AmaniGrupo1/AmaniAndroid) · [Arquitectura y puesta en marcha](https://github.com/AmaniGrupo1/AmaniAndroid/blob/master/Readme.md)
-
-<!-- Captura o GIF: ![Captura de la aplicación Android de Amani]([COMPLETAR]) -->
-
-> Amani es un trabajo compartido: los enlaces muestran el producto del equipo y no atribuyen todas sus funcionalidades a una sola persona.
-
-### 03 · PokéManager
-
-**Proyecto personal de aprendizaje · Kotlin / Jetpack Compose / Firebase**
-
-Aplicación Android para gestionar un equipo Pokémon, con autenticación, persistencia por usuario y consulta de datos de PokéAPI. Integra Firebase Auth, Firestore, Retrofit y Koin con una organización MVVM.
-
-[Explorar proyecto](https://github.com/irilopa/PokeManager) · [Descripción y configuración](https://github.com/irilopa/PokeManager/blob/master/README.md)
-
-<!-- Captura o GIF: ![Captura de PokéManager]([COMPLETAR]) -->
-
----
-
-## Tecnologías con las que trabajo
-
-| Área | Tecnologías |
-| :--- | :--- |
-| **Backend** | Java · Spring Boot · APIs REST · JPA/Hibernate |
-| **Android** | Kotlin · Jetpack Compose · MVVM · Koin · Retrofit |
-| **Datos y servicios** | SQL · PostgreSQL · Firebase |
-| **Entornos y entrega** | Git · Docker y GCP (backend de Amani) · GitHub Actions (proyectos de Amani) |
-
-## Aprendizaje y próximos pasos
-
-- Profundizar en arquitectura, pruebas y documentación de aplicaciones.
-- Seguir investigando y profundizando en Docker, GCP y GitHub Actions.
-- Curso de AWS realizado; sin certificación AWS.
-
-## Hablemos
-
-Si buscas un perfil junior de **Java/Spring Boot** o **Android/Kotlin**, puedes conocer mis proyectos y contactar conmigo:
-
-**[Portfolio](https://ivanrilopa.com)** · **[LinkedIn](https://www.linkedin.com/in/ivan-lopez-rilopa)** · **[Correo electrónico](mailto:ivanrilopa22@gmail.com)**
+- **Backend** · Java, Spring Boot, APIs REST, JPA/Hibernate, PostgreSQL
+- **Android** · Kotlin, Jetpack Compose, MVVM, Koin, Retrofit, Firebase
+- **Entornos y entrega** · Git, Docker, Google Cloud y GitHub Actions
