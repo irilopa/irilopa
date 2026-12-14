@@ -1,39 +1,28 @@
 # Iván López Rilopa
 
-![Desarrollo backend y Android con Java, Spring Boot, Kotlin y Jetpack Compose](assets/profile-banner.svg)
+**Desarrollador junior · Java/Spring Boot y Android/Kotlin**<br>
+Madrid · Disponible en remoto, híbrido o presencial
 
-**Desarrollador junior de backend y Android · Madrid**
-
-Desarrollo APIs REST con **Java, Spring Boot y PostgreSQL** y aplicaciones Android con **Kotlin y Jetpack Compose**. Tengo formación en Desarrollo de Aplicaciones Multiplataforma y en Sistemas Microinformáticos y Redes. Busco mi primer puesto junior en backend Java o Android en Madrid, con opciones presenciales, híbridas o remotas.
-
-[Portfolio](https://ivanrilopa.com) · [LinkedIn](https://www.linkedin.com/in/ivan-lopez-rilopa) · [Correo](mailto:ivanrilopa22@gmail.com)
-
-## Proyectos destacados
-
-### Amani · Plataforma para consultas psicológicas
-
-Proyecto de equipo de mis prácticas curriculares. Amani conecta a pacientes y psicólogos y reúne la gestión de citas, el historial clínico y la mensajería en una misma plataforma.
-
-- **Backend.** Configuré con el equipo la integración con Firebase Admin, el entorno en Google Cloud y la ejecución del servicio con Docker. [API REST en Java y Spring Boot](https://github.com/AmaniGrupo1/amani-apirest#readme)
-- **Android.** Desarrollé el chat entre pacientes y psicólogos con apoyo del equipo y contribuí a la agenda de ambos perfiles. [App en Kotlin y Jetpack Compose](https://github.com/AmaniGrupo1/AmaniAndroid#readme)
-
-### PokéManager · Colección Pokémon para Android
-
-Proyecto personal. La app permite guardar una colección por usuario, buscar y filtrar por tipo y consultar las debilidades de cada Pokémon. Usa Firebase Authentication y Cloud Firestore, y consulta PokéAPI con Retrofit para rellenar las fichas.
-
-[Ver código y configuración](https://github.com/irilopa/PokeManager#readme) · [Ver todas las capturas](https://github.com/irilopa/PokeManager#capturas)
-
-<p>
-  <img src="https://raw.githubusercontent.com/irilopa/PokeManager/main/docs/screenshots/coleccion.png" alt="Colección de Pokémon con buscador y filtros por tipo" width="160">
-  <img src="https://raw.githubusercontent.com/irilopa/PokeManager/main/docs/screenshots/detalle.png" alt="Ficha de Charizard con tipos y estadísticas" width="160">
-</p>
-
-### Taller .NET · Gestión de un taller mecánico
-
-Proyecto en equipo. Aplicación web en **C# y ASP.NET Core MVC** para gestionar vehículos, reparaciones y repuestos. Usa ASP.NET Core Identity para la autenticación y los permisos por rol, Razor para las vistas y Entity Framework Core con SQLite para almacenar los datos.
+Conecto aplicaciones Android con APIs REST en Java. Combino mi formación en DAM con una base previa en sistemas (SMR). Busco mi primer puesto junior en backend Java o desarrollo Android.
 
 ## Tecnologías
 
-- **Backend** · Java, Spring Boot, APIs REST, JPA/Hibernate, PostgreSQL, C#, ASP.NET Core MVC, Entity Framework Core, SQLite
-- **Android** · Kotlin, Jetpack Compose, MVVM, Koin, Retrofit, Firebase
-- **Entornos y entrega** · Git, Docker, Google Cloud y GitHub Actions
+- **Lenguajes** · Java, Kotlin, C# y Go
+- **Android** · Jetpack Compose, Retrofit, Koin y Firebase
+- **Backend** · Spring Boot, JPA, ASP.NET Core MVC, Entity Framework Core y PostgreSQL
+- **DevOps** · Docker, Google Cloud y GitHub Actions
+
+## Proyectos destacados
+
+- **[AMANI](https://github.com/AmaniGrupo1/AmaniAndroid)** — Plataforma de consultas psicológicas · Kotlin, Jetpack Compose, Java y Spring Boot. Con el equipo, trabajé en la agenda y el chat de Android. En el [backend](https://github.com/AmaniGrupo1/amani-apirest) conecté Firebase Admin, configuré Google Cloud y preparé el servicio para ejecutarlo en Docker.
+- **[PokéManager](https://github.com/irilopa/PokeManager)** — Aplicación Android para gestionar una colección de Pokémon · Kotlin, Jetpack Compose y Firebase. Integré PokéAPI con Retrofit para completar las fichas y usé Firestore para sincronizar la colección de cada usuario.
+- **[Taller .NET](https://github.com/certidevs/g3_aspnet)** — Aplicación web para gestionar vehículos, reparaciones y recambios · C#, ASP.NET Core MVC y Entity Framework Core. En este proyecto de equipo, implementé la subida de fotos de vehículos y la generación de miniaturas, y contribuí a automatizar el despliegue en Cloud Run con GitHub Actions.
+- **[DevDeck](https://github.com/irilopa/DevDeck)** — Panel de escritorio para gestionar Docker y supervisar el sistema · Go, Wails y Svelte. Mejoré el diagnóstico de Docker y añadí una caché para las métricas del sistema.
+
+## Ahora mismo
+
+Preparo el examen AWS Certified Solutions Architect – Associate (SAA-C03).
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/ivan-lopez-rilopa/) · [ivanrilopa.com](https://ivanrilopa.com) · [ivanrilopa22@gmail.com](mailto:ivanrilopa22@gmail.com)
