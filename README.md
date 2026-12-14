@@ -28,8 +28,12 @@ Proyecto personal. La app permite guardar una colección por usuario, buscar y f
   <img src="https://raw.githubusercontent.com/irilopa/PokeManager/main/docs/screenshots/detalle.png" alt="Ficha de Charizard con tipos y estadísticas" width="160">
 </p>
 
+### Taller .NET · Gestión de un taller mecánico
+
+Proyecto en equipo. Aplicación web en **C# y ASP.NET Core MVC** para gestionar vehículos, reparaciones y repuestos. Usa ASP.NET Core Identity para la autenticación y los permisos por rol, Razor para las vistas y Entity Framework Core con SQLite para almacenar los datos.
+
 ## Tecnologías
 
-- **Backend** · Java, Spring Boot, APIs REST, JPA/Hibernate, PostgreSQL
+- **Backend** · Java, Spring Boot, APIs REST, JPA/Hibernate, PostgreSQL, C#, ASP.NET Core MVC, Entity Framework Core, SQLite
 - **Android** · Kotlin, Jetpack Compose, MVVM, Koin, Retrofit, Firebase
 - **Entornos y entrega** · Git, Docker, Google Cloud y GitHub Actions
