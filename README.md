@@ -1,28 +1,102 @@
-# Iván López Rilopa
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Iván López Rilopa — Desarrollador junior backend y Android" width="100%" />
+</div>
 
-**Desarrollador junior · Java/Spring Boot y Android/Kotlin**<br>
-Madrid · Disponible en remoto, híbrido o presencial
+<div align="center">
 
-Conecto aplicaciones Android con APIs REST en Java. Combino mi formación en DAM con una base previa en sistemas (SMR). Busco mi primer puesto junior en backend Java o desarrollo Android.
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Iván%20López%20Rilopa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivan-lopez-rilopa/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-ivanrilopa.com-155E75?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ivanrilopa.com)
+  [![Email](https://img.shields.io/badge/Email-ivanrilopa22%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ivanrilopa22@gmail.com)
 
-## Tecnologías
+</div>
 
-- **Lenguajes** · Java, Kotlin, C# y Go
-- **Android** · Jetpack Compose, Retrofit, Koin y Firebase
-- **Backend** · Spring Boot, JPA, ASP.NET Core MVC, Entity Framework Core y PostgreSQL
-- **DevOps** · Docker, Google Cloud y GitHub Actions
+## 👋 Sobre mí
 
-## Proyectos destacados
+Soy **desarrollador junior** con formación en **Desarrollo de Aplicaciones Multiplataforma (DAM)** y experiencia previa en sistemas. Disfruto construyendo productos completos: desde una app Android con Kotlin hasta la API que la conecta con datos y servicios en la nube.
 
-- **[AMANI](https://github.com/AmaniGrupo1/AmaniAndroid)** — Plataforma de consultas psicológicas · Kotlin, Jetpack Compose, Java y Spring Boot. Con el equipo, trabajé en la agenda y el chat de Android. En el [backend](https://github.com/AmaniGrupo1/amani-apirest) conecté Firebase Admin, configuré Google Cloud y preparé el servicio para ejecutarlo en Docker.
-- **[PokéManager](https://github.com/irilopa/PokeManager)** — Aplicación Android para gestionar una colección de Pokémon · Kotlin, Jetpack Compose y Firebase. Integré PokéAPI con Retrofit para completar las fichas y usé Firestore para sincronizar la colección de cada usuario.
-- **[Taller .NET](https://github.com/certidevs/g3_aspnet)** — Aplicación web para gestionar vehículos, reparaciones y recambios · C#, ASP.NET Core MVC y Entity Framework Core. En este proyecto de equipo, implementé la subida de fotos de vehículos y la generación de miniaturas, y contribuí a automatizar el despliegue en Cloud Run con GitHub Actions.
-- **[DevDeck](https://github.com/irilopa/DevDeck)** — Panel de escritorio para gestionar Docker y supervisar el sistema · Go, Wails y Svelte. Mejoré el diagnóstico de Docker y añadí una caché para las métricas del sistema.
+- 🔎 **Busco mi primera oportunidad profesional** como desarrollador **Java/Spring Boot Backend** o **Android/Kotlin**.
+- 📍 Con base en **Madrid**, abierto a posiciones **remotas, híbridas o presenciales**.
+- 🧩 Me interesa transformar requisitos en soluciones claras, mantenibles y útiles.
+- ☁️ Tengo experiencia práctica con APIs REST, Firebase, Google Cloud, Docker y GitHub Actions.
+- 🎯 Actualmente me preparo para la certificación **AWS Certified Solutions Architect – Associate (SAA-C03)**.
 
-## Ahora mismo
+## 🛠️ Stack tecnológico
 
-Preparo el examen AWS Certified Solutions Architect – Associate (SAA-C03).
+<div align="center">
 
-## Contacto
+### Backend
 
-[LinkedIn](https://www.linkedin.com/in/ivan-lopez-rilopa/) · [ivanrilopa.com](https://ivanrilopa.com) · [ivanrilopa22@gmail.com](mailto:ivanrilopa22@gmail.com)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+### Android y aplicaciones
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white)
+
+### Cloud y herramientas
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+## 🚀 Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/AmaniGrupo1/AmaniAndroid">AMANI</a></h3>
+      <p>Plataforma para gestionar consultas psicológicas, desarrollada en equipo.</p>
+      <p><strong>Mi contribución:</strong> agenda y chat en Android, integración de Firebase Admin en backend, configuración de Google Cloud y contenedorización con Docker.</p>
+      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Java</code> <code>Spring Boot</code></p>
+      <p><a href="https://github.com/AmaniGrupo1/amani-apirest">Ver backend →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 <a href="https://github.com/irilopa/PokeManager">PokéManager</a></h3>
+      <p>Aplicación Android para gestionar una colección personal de Pokémon.</p>
+      <p><strong>Mi contribución:</strong> consumo de PokéAPI con Retrofit y sincronización de colecciones por usuario mediante Firestore.</p>
+      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Firebase</code> <code>Retrofit</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 <a href="https://github.com/certidevs/g3_aspnet">Taller .NET</a></h3>
+      <p>Aplicación web para gestionar vehículos, reparaciones y recambios.</p>
+      <p><strong>Mi contribución:</strong> subida de imágenes y generación de miniaturas, además de colaborar en el despliegue automatizado en Cloud Run.</p>
+      <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>EF Core</code> <code>GitHub Actions</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐳 <a href="https://github.com/irilopa/DevDeck">DevDeck</a></h3>
+      <p>Panel de escritorio para gestionar Docker y monitorizar el sistema.</p>
+      <p><strong>Mi contribución:</strong> mejoras en el diagnóstico de Docker y una caché para las métricas del sistema.</p>
+      <p><code>Go</code> <code>Wails</code> <code>Svelte</code> <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
+
+## 📊 Actividad en GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=irilopa&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&locale=es" alt="Estadísticas de GitHub de Iván" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irilopa&layout=compact&hide_border=true&theme=transparent&locale=es" alt="Lenguajes más utilizados por Iván" />
+</div>
+
+## 🤝 Contacto
+
+¿Tienes una oportunidad junior, un proyecto interesante o simplemente quieres conectar?
+
+<div align="center">
+
+  **[Visita mi portfolio](https://ivanrilopa.com) · [Conecta en LinkedIn](https://www.linkedin.com/in/ivan-lopez-rilopa/) · [Envíame un correo](mailto:ivanrilopa22@gmail.com)**
+
+</div>
